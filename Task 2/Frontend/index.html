@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Chat Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="chat-container">
+
+        <h1>Simple Chat Assistant</h1>
+        <p class="subtitle">Ask questions about your documents</p>
+
+        <div id="chat-messages" class="chat-messages">
+            <div class="message bot">
+                Hello! Welcome. How can I help you today?
+            </div>
+        </div>
+
+        <div class="chat-input">
+            <input
+                type="text"
+                id="message-input"
+                placeholder="Type your message..."
+            >
+            <button onclick="sendMessage()">Send</button>
+        </div>
+
+        <div class="upload-section">
+            <h3>Upload Document</h3>
+            <input type="file" id="file-input" accept=".pdf,.docx">
+            <button onclick="uploadDocument()">Upload</button>
+            <p id="upload-status"></p>
+        </div>
+
+        <div class="email-section">
+            <h3>Email Draft</h3>
+            <button onclick="draftEmail()">Draft Email</button>
+            <textarea
+                id="email-draft"
+                placeholder="Your email draft will appear here..."
+            ></textarea>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
