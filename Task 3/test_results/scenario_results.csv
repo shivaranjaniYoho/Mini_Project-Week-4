@@ -1,0 +1,11 @@
+scenario,category,status,response_time_ms,tool_used,response
+Working hours,Document,PASS,0.54,Document Tool,"Working Hours  Employees should work from 9:00 AM to 6:00 PM, Monday to Friday.  2. Leave Policy  Employees are eligible for 20 days of paid leave every year. Employees must get manager approval before taking planned leave.  3. Work From Home  Employees can work from home up to two days per week wit"
+Leave policy,Document,PASS,0.74,Document Tool,Leave Policy  Employees are eligible for 20 days of paid leave every year. Employees must get manager approval before taking planned leave.  3. Work From Home  Employees can work from home up to two days per week with manager approval.  4. Attendance  Employees must mark their attendance every worki
+Work from home,Document,PASS,0.58,Document Tool,Work From Home  Employees can work from home up to two days per week with manager approval.  4. Attendance  Employees must mark their attendance every working day.  5. Sick Leave  Employees can take sick leave when they are unwell. They should inform their manager.  6. Performance Review  Employee p
+CEO favourite food,Unanswerable,PASS,1.79,Document Tool,I don't know. The answer is not available in the document.
+Number of company employees,Unanswerable,PASS,1.2,Document Tool,I don't know. The answer is not available in the document.
+Find customer Rahul,CRM,PASS,0.01,CRM Tool,"{'name': 'Rahul', 'email': 'rahul@gmail.com', 'city': 'Chennai', 'membership': 'Premium'}"
+Find customer Priya,CRM,PASS,0.01,CRM Tool,"{'name': 'Priya', 'email': 'priya@gmail.com', 'city': 'Bangalore', 'membership': 'Gold'}"
+Check Rahul's order status,Order,PASS,0.01,Order Tool,"{'customer': 'Rahul', 'product': 'Laptop', 'status': 'Shipped', 'delivery_date': '2026-12-25'}"
+Check Priya's delivery date,Order,PASS,0.01,Order Tool,"{'customer': 'Priya', 'product': 'Mobile Phone', 'status': 'Processing', 'delivery_date': 'Not available'}"
+Create customer email,Email,PASS,0.01,Email Draft Tool,"{'subject': 'Update on your order 1001', 'body': 'Dear Rahul,\n\nThank you for contacting us.\n\nWe would like to inform you that your order 1001\nis currently Shipped.\n\nThank you for your patience.\n\nBest regards,\nCustomer Support Team\n'}"
